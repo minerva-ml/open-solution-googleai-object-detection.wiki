@@ -12,22 +12,33 @@ Check some exploration in [here](https://github.com/neptune-ml/open-solution-goo
 Nothing fancy here. We are working with a typical pytorch bunch:
 * dataset
 * dataloader
-* * We do preprocess the images with a standard pytorch values:
-* * ```python
-* * MEAN = [0.485, 0.456, 0.406]
-* * STD = [0.229, 0.224, 0.225]
+
+* * We preprocess the images with standard pytorch values for pretrained models:
+```python
+MEAN = [0.485, 0.456, 0.406]
+STD = [0.229, 0.224, 0.225]
 ```
+** no augmentation as of now but since the dataset is huge I doubt we'd need it
+
 * sampler. We are using random sampling of 30000 images per epoch for now. We are planning on introducing hard negative sampling or at least some smarter choice of class distributions.
 
 
 # Validation
-* TF code packed in a user-friendly wrapper
-* some results
+* It took a while but we managed to wrap competition metric calculation from `tensorflow/models/research/object_detection` in a nice and easy to use function. If you are interested in this part just go to the `src/utils.py`
+* We use the `valid_ids` provided by organizers but we added a little twist where we can choose which object classes we want to train/evaluate on. Good for debugging and lets you check if the network is learning anything.
 
 # Model
 ### RetinaNet
-Model training can be monitored [here](https://app.neptune.ml/-/dashboard/experiment/b15f2f6f-f053-4097-b42c-5bb7f1b5cd1a)
+* We took the implementation from https://github.com/kuangliu/pytorch-retinanet
+* Having read the [paper](https://arxiv.org/abs/1708.02002) we realized there is some stuff missing so:
+** we added initialization explained in there
+** we added a functionality that lets you switch easily between different resnet versions (34, 50, 101, 152)
+* We made the non max suppression parallel to make sure that we can submit our solution before christmass
 
+**Note**
+It took us a while to realize that batchnorm2d needs to be in eval mode during training. It wasn't training with it on. Potentially freezing the entire resnet backbone for an epoch and then unfreezing it (and batchnorm2d too) could be the way to go.
+
+You can check the model training on [neptune.ml](https://app.neptune.ml/-/dashboard/experiment/b15f2f6f-f053-4097-b42c-5bb7f1b5cd1a)
 
 
 # Pipeline diagram
