@@ -13,6 +13,7 @@ Nothing fancy here. We are working with a typical pytorch bunch:
 * Dataset
 * Dataloader
   * We preprocess the images with standard pytorch values for pretrained models:
+
 ```python
 MEAN = [0.485, 0.456, 0.406]
 STD = [0.229, 0.224, 0.225]
