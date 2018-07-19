@@ -19,6 +19,7 @@ MEAN = [0.485, 0.456, 0.406]
 STD = [0.229, 0.224, 0.225]
 ```
    * no augmentation as of now but since the dataset is huge I doubt we'd need it
+
 * Sampler 
    * We are using random sampling of 30000 images per epoch for now. We are planning on introducing hard negative sampling or at least some smarter choice of class distributions.
 
