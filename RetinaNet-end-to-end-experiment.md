@@ -14,10 +14,10 @@ Nothing fancy here. We are working with a typical pytorch bunch:
 * Dataloader
   * We preprocess the images with standard pytorch values for pretrained models:
 
-```python
-MEAN = [0.485, 0.456, 0.406]
-STD = [0.229, 0.224, 0.225]
-```
+   ```python
+   MEAN = [0.485, 0.456, 0.406] 
+   STD = [0.229, 0.224, 0.225]
+   ```
   * no augmentation as of now but since the dataset is huge I doubt we'd need it
 
 * Sampler 
