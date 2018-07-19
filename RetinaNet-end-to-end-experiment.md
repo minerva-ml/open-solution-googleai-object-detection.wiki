@@ -10,8 +10,8 @@ text
 text
 
 # Validation
-### TF code packed in a user-friendly wrapper
-### some results
+* TF code packed in a user-friendly wrapper
+* some results
 
 # Model
 ### RetinaNet
