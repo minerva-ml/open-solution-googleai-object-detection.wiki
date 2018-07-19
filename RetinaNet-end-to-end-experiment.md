@@ -40,6 +40,7 @@ Nothing fancy here. We are working with a typical pytorch bunch:
 It took us a while to realize that batchnorm2d needs to be in eval mode during training. It wasn't training with it on. Potentially freezing the entire resnet backbone for an epoch and then unfreezing it (and batchnorm2d too) could be the way to go.
 
 You can check the model training on [neptune.ml](https://app.neptune.ml/-/dashboard/experiment/b15f2f6f-f053-4097-b42c-5bb7f1b5cd1a)
+![solution-1_training](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/ecb9c8612e2d090eb7c579440689858e1d98f192/googleai_neptune_training.png)
 
 
 # Pipeline diagram
