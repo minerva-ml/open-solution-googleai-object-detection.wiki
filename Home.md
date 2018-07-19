@@ -1,5 +1,9 @@
 # Welcome to our Wiki :dolphin:
-We document our work here, show code snippets and additional explanations.
+* Here, we document our work and explain some details regarding techniques used.
+* [Step by step installation :desktop_computer:](Step-by-step-installation)
 
-## Open solutions
-- Solution 1: *palm tree* :palm_tree:
+## Open Solutions
+| link to code| CV | LB | link to description |
+|:---:|:---:|:---:|:---:|
+|[palm-tree :palm_tree:](https://github.com/neptune-ml/open-solution-googleai-object-detection/tree/palm-tree)|||[RetinaNet-end-to-end-experiment](RetinaNet-end-to-end-experiment)|
+|*cactus* :cactus:|||:construction_worker_woman: *in progress...*|
