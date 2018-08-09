@@ -5,4 +5,4 @@
 | link to code| CV | LB | link to description |
 |:---:|:---:|:---:|:---:|
 |[palm-tree :palm_tree:](https://github.com/neptune-ml/open-solution-googleai-object-detection/tree/palm-tree)|||[RetinaNet-end-to-end-experiment](RetinaNet-end-to-end-experiment)|
-|*cactus* :cactus:|||:construction_worker_woman: *in progress...*|
+|cactus :cactus:|||[RetinaNet with sampler](RetinaNet-with-sampler)|
