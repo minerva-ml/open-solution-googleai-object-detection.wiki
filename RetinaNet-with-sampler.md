@@ -12,7 +12,7 @@ All our experiments are available here: [Experiments :rocket:](https://app.neptu
 # Dataset
 GoogleAI object detection **open-images-v4** dataset. It is large, it is difficult and I think it will stay with us for a little while so it is probably a good idea to get familiar with it. Check [dataset_exploration](https://github.com/neptune-ml/open-solution-googleai-object-detection/tree/master/notebooks/dataset_exploration.ipynb) notebook.
 
-# Analysis of the problem
+# Part 1: Analysis of the problem
 We quickly decided that this competition consist of two subproblems, each to be approached separately:
 
 - *First subproblem* is classes related to *people* and *clothing*, because the bboxes overlap a lot and there are multiple bboxes per image. Here, we have approximately 80 classes.
@@ -31,7 +31,8 @@ We quickly decided that this competition consist of two subproblems, each to be 
 ## Open Questions
 * What to do with highly overlapping bboxes (*people* and *clothing* subproblem).
 
-# Code :computer:
+# Part 2: Technical details
+## Code :computer:
 What you can see on [master branch](https://github.com/neptune-ml/open-solution-googleai-object-detection) is training procedure on 10 classes -&gt; you can extend it to work on the entire dataset. We worked with this code to quickly iterate over various ideas.
 
 ## Preprocessing
@@ -43,7 +44,6 @@ Nothing fancy here. We are working with PyTorch abstraction:
    MEAN = [0.485, 0.456, 0.406] 
    STD  = [0.229, 0.224, 0.225]
    ```
-  * no augmentation as of now but since the dataset is huge I doubt we'd need it
 
 ## Model - RetinaNet :eye:
 * We took the implementation from https://github.com/kuangliu/pytorch-retinanet
@@ -55,5 +55,3 @@ Nothing fancy here. We are working with PyTorch abstraction:
 ## Validation
 * It took a while but we managed to **wrap competition metric calculation** from `tensorflow/models/research/object_detection` in a nice and easy to use function. If you are interested in this part just go to the `src/utils.py`
 * We use the `valid_ids` provided by organizers but we added a little twist where we can choose which object classes we want to train/evaluate on. Good for debugging and lets you check if the network is learning anything.
-
-
