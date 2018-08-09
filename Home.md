@@ -2,6 +2,6 @@
 Here, we document our work and explain some details regarding techniques used.
 
 ## Open Solutions
-| link to code| CV | LB | link to description |
-|:---:|:---:|:---:|:---:|
-|[palm-tree :palm_tree:](RetinaNet-with-sampler)|
+| link to code| link to description |
+|:---:|:---:|
+|[solution-1]()|[palm-tree :palm_tree:](RetinaNet-with-sampler)|
