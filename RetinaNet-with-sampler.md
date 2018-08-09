@@ -52,6 +52,6 @@ Nothing fancy here. We are working with PyTorch abstraction:
   * we added a functionality that lets you switch easily between different resnet versions (34, 50, 101, 152)
 * We made the non max suppression parallel to make sure that we can submit our solution before christmass
 
-## Validation
+## Validation :gem:
 * It took a while but we managed to **wrap competition metric calculation** from `tensorflow/models/research/object_detection` in a nice and easy to use function. If you are interested in this part just go to the `src/utils.py`
 * We use the `valid_ids` provided by organizers but we added a little twist where we can choose which object classes we want to train/evaluate on. Good for debugging and lets you check if the network is learning anything.
