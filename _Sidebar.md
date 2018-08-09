@@ -1,5 +1,4 @@
 ## [Home](Home)
 
 ## Open Solutions
-1. palm-tree :palm_tree:: [RetinaNet-end-to-end-experiment](RetinaNet-end-to-end-experiment)
-1. cactus :cactus:: [RetinaNet with sampler](RetinaNet-with-sampler)
+1. palm-tree :palm_tree:: [RetinaNet with sampler](RetinaNet-with-sampler)
